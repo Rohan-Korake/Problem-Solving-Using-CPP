@@ -22,8 +22,8 @@ int main()
         return 0;
     }
 
-    // Added spaces between the closing angle brackets (> >)
     vector<vector<int>> matrix(rowCount, vector<int>(colCount));
+    int nonZeroCount = 0;
 
     for (int i = 0; i < rowCount; i++)
     {
@@ -31,15 +31,6 @@ int main()
         {
             cout << "Enter the element at index ( " << i << " , " << j << " ) : ";
             cin >> matrix[i][j];
-        }
-    }
-
-    // Count non-zero elements to size the spare matrix properly
-    int nonZeroCount = 0;
-    for (int i = 0; i < rowCount; i++)
-    {
-        for (int j = 0; j < colCount; j++)
-        {
             if (matrix[i][j] != 0)
             {
                 nonZeroCount++;
@@ -47,11 +38,8 @@ int main()
         }
     }
 
-    // Sparse matrix always has 3 columns: [Row, Column, Value]
-    // Total rows = nonZeroCount + 1 (for metadata)
     vector<vector<int>> sparseMatrix(nonZeroCount + 1, vector<int>(3));
 
-    // Store metadata in the first row
     sparseMatrix[0][0] = rowCount;
     sparseMatrix[0][1] = colCount;
     sparseMatrix[0][2] = nonZeroCount;
