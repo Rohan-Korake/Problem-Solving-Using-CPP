@@ -24,3 +24,6 @@ A collection of data structures and algorithms solved in C++.
 |   16    | **Pizza Parlor**                        | A simple program to Implement Pizza Parlor Using Circular Linked List                     |        [View Code](./pizzaParlor.cpp)         |
 |   17    | **Input Restricted Deque**              | A simple program to Implement Input Restricted Deque                                      |    [View Code](./inputRestrictedDeque.cpp)    |
 |   18    | **Output Restricted Deque**             | A simple program to Implement Output Restricted Deque                                     |   [View Code](./outputRestrictedDeque.cpp)    |
+|   19    | **Prefix To Infix**                     | A simple program to perform Prefix To Infix Expression                                    |       [View Code](./prefixToInfix.cpp)        |
+|   20    | **Infix To Postfix**                    | A simple program to perform Infix To Postfix Expression                                   |       [View Code](./infixToPostfix.cpp)       |
+|   21    | **Postfix Evalution**                   | A simple program to perform Postfix Evalution                                             |          [View Code](./Postfix.cpp)           |
