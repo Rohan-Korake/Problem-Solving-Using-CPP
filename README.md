@@ -19,3 +19,4 @@ A collection of data structures and algorithms solved in C++.
 |   11    | **Insertion Search**                    | A simple program to display Insertion Search                                              |      [View Code](./insertionSearch.cpp)       |
 |   12    | **Linear Search**                       | A simple program to display Linear Search                                                 |        [View Code](./linearSearch.cpp)        |
 |   13    | **Placement Information System**        | A simple program to Implement Placement Information System using Linked List              | [View Code](./placementInformationSystem.cpp) |
+|   14    | **2x2 Suduko Solver Using Backtraking** | A simple program to Implement 2x2 Suduko Solver Using Backtraking                         |         [View Code](./suduko2x2.cpp)          |
