@@ -20,3 +20,4 @@ A collection of data structures and algorithms solved in C++.
 |   12    | **Linear Search**                       | A simple program to display Linear Search                                                 |        [View Code](./linearSearch.cpp)        |
 |   13    | **Placement Information System**        | A simple program to Implement Placement Information System using Linked List              | [View Code](./placementInformationSystem.cpp) |
 |   14    | **2x2 Suduko Solver Using Backtraking** | A simple program to Implement 2x2 Suduko Solver Using Backtraking                         |         [View Code](./suduko2x2.cpp)          |
+|   15    | **Pizza Parlor**                        | A simple program to Implement Pizza Parlor Using Circular Linked List                     |        [View Code](./pizzaParlor.cpp)         |
